@@ -9,3 +9,4 @@ dist/
 .env
 .env.*
 *.log
+ML_part/ASL_recognition_system/asl_dataset/
